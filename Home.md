@@ -1,0 +1,15 @@
+Pages to add:
+
+* Development setup
+  * Steps to setup the development environment
+* About the project
+  * What the Drury Mirror is
+  * What this project does (admin website, news website and app)
+* Understanding the codebase
+  * Explanation of the tools used (Next, Docker, Prisma, etc.) and how to use them
+  * Explanation of the project structure (API routes, pages, etc.)
+  * Instructions on how to add to the code (API routes, pages, etc.)
+* Production setup
+  * How to deploy the project to the Drury server
+  * How to manage the already deployed project
+  * Where to obtain credentials to login to the server
