@@ -2,6 +2,7 @@ Pages to add:
 
 * Development setup
   * Steps to setup the development environment
+  * This could just be the README file in the repo instead of a wiki page
 * About the project
   * What the Drury Mirror is
   * What this project does (admin website, news website and app)
