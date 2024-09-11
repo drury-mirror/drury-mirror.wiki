@@ -13,3 +13,7 @@ Pages to add:
   * How to deploy the project to the Drury server
   * How to manage the already deployed project
   * Where to obtain credentials to login to the server
+* Research and Development resources
+  * Team charter
+  * Sprints
+  * Other useful information for the current and future development teams
