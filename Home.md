@@ -17,3 +17,5 @@ Pages to add:
   * Team charter
   * Sprints
   * Other useful information for the current and future development teams
+* About our team (Core Software)
+  * Names, roles, etc.
